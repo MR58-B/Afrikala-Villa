@@ -1,0 +1,1544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afrikala Villa | Luxury Hotel & Resort | Official Site</title>
+    <meta name="description" content="Experience unparalleled luxury infused with rich African heritage at Afrikala Villa. Discover exquisite rooms, world-class fine dining, and pristine relaxation.">
+    <meta name="keywords" content="luxury hotel, African heritage resort, Afrikala Villa, premium suites, fine dining, boutique resort">
+    
+    <!-- Preconnect Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5 & Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        /* --- DESIGN SYSTEM & TOKENS --- */
+        :root {
+            --primary-dark: #1F4D3A;
+            --primary-dark-rgb: 31, 77, 58;
+            --accent-gold: #C9A227;
+            --accent-gold-hover: #B08D1E;
+            --pure-white: #FFFFFF;
+            --charcoal: #2C2C2C;
+            --warm-beige: #F8F5F0;
+            --transition-smooth: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+            --font-headings: 'Playfair Display', serif;
+            --font-body: 'Poppins', sans-serif;
+        }
+
+        /* --- GLOBAL BASICS --- */
+        body {
+            font-family: var(--font-body);
+            color: var(--charcoal);
+            background-color: var(--pure-white);
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+        
+        h1, h2, h3, h4, h5, h6, .display-font {
+            font-family: var(--font-headings);
+            font-weight: 600;
+        }
+
+        .section-padding {
+            padding: 100px 0;
+        }
+
+        .bg-beige {
+            background-color: var(--warm-beige);
+        }
+
+        /* --- SCROLLBAR --- */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--warm-beige);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--primary-dark);
+            border-radius: 4px;
+        }
+
+        /* --- BUTTONS & INTERACTIVES --- */
+        .btn-gold {
+            background-color: var(--accent-gold);
+            color: var(--pure-white);
+            font-weight: 500;
+            letter-spacing: 1px;
+            padding: 12px 30px;
+            border-radius: 0;
+            border: 1px solid var(--accent-gold);
+            transition: var(--transition-smooth);
+            text-transform: uppercase;
+            font-size: 0.85rem;
+        }
+        .btn-gold:hover, .btn-gold:focus {
+            background-color: transparent;
+            color: var(--accent-gold);
+            border-color: var(--accent-gold);
+        }
+
+        .btn-outline-gold {
+            background-color: transparent;
+            color: var(--accent-gold);
+            font-weight: 500;
+            letter-spacing: 1px;
+            padding: 12px 30px;
+            border-radius: 0;
+            border: 1px solid var(--accent-gold);
+            transition: var(--transition-smooth);
+            text-transform: uppercase;
+            font-size: 0.85rem;
+        }
+        .btn-outline-gold:hover, .btn-outline-gold:focus {
+            background-color: var(--accent-gold);
+            color: var(--pure-white);
+        }
+
+        .btn-dark-green {
+            background-color: var(--primary-dark);
+            color: var(--pure-white);
+            font-weight: 500;
+            letter-spacing: 1px;
+            padding: 12px 30px;
+            border-radius: 0;
+            border: 1px solid var(--primary-dark);
+            transition: var(--transition-smooth);
+            text-transform: uppercase;
+            font-size: 0.85rem;
+        }
+        .btn-dark-green:hover {
+            background-color: transparent;
+            color: var(--primary-dark);
+        }
+
+        /* --- STICKY NAVIGATION --- */
+        .navbar {
+            transition: var(--transition-smooth);
+            padding: 25px 0;
+            z-index: 1050;
+        }
+        .navbar.scrolled {
+            background-color: var(--primary-dark) !important;
+            padding: 15px 0;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+        }
+        .navbar-brand {
+            font-family: var(--font-headings);
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: var(--pure-white) !important;
+        }
+        .navbar-brand span {
+            color: var(--accent-gold);
+        }
+        .nav-link {
+            color: rgba(255,255,255,0.85) !important;
+            font-size: 0.9rem;
+            font-weight: 400;
+            margin: 0 10px;
+            transition: var(--transition-smooth);
+            position: relative;
+        }
+        .nav-link:hover, .nav-link.active {
+            color: var(--accent-gold) !important;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 1px;
+            bottom: 0;
+            left: 50%;
+            background-color: var(--accent-gold);
+            transition: var(--transition-smooth);
+            transform: translateX(-50%);
+        }
+        .nav-link:hover::after, .nav-link.active::after {
+            width: 80%;
+        }
+
+        /* --- HERO & PARALLAX --- */
+        .hero-section {
+            height: 100vh;
+            position: relative;
+            background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.55)), 
+                        url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--pure-white);
+        }
+        .hero-title {
+            font-size: 4rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            animation: fadeInUp 1s ease forwards;
+        }
+        .hero-subtitle {
+            font-size: 1.2rem;
+            font-weight: 300;
+            letter-spacing: 2px;
+            max-width: 700px;
+            margin: 0 auto 40px auto;
+            animation: fadeInUp 1.2s ease forwards;
+        }
+        .hero-buttons {
+            animation: fadeInUp 1.4s ease forwards;
+        }
+        
+        /* Animated Scroll Indicator */
+        .scroll-indicator {
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            color: var(--pure-white);
+            text-decoration: none;
+            opacity: 0.8;
+            transition: var(--transition-smooth);
+        }
+        .scroll-indicator:hover {
+            color: var(--accent-gold);
+            opacity: 1;
+        }
+        .scroll-indicator span {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 8px;
+        }
+        .scroll-indicator i {
+            animation: bounce 2s infinite;
+            font-size: 1.2rem;
+        }
+
+        /* --- FLOATING BOOKING WIDGET --- */
+        .booking-widget-container {
+            position: relative;
+            margin-top: -60px;
+            z-index: 99;
+            padding: 0 15px;
+        }
+        .booking-widget {
+            background: var(--pure-white);
+            box-shadow: 0 15px 50px rgba(0,0,0,0.08);
+            padding: 30px;
+            border-bottom: 4px solid var(--accent-gold);
+        }
+        .booking-widget .form-label {
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--primary-dark);
+            margin-bottom: 8px;
+        }
+        .booking-widget .form-control, .booking-widget .form-select {
+            border: 1px solid #E5E5E5;
+            padding: 12px;
+            border-radius: 0;
+            font-size: 0.9rem;
+            color: var(--charcoal);
+            transition: var(--transition-smooth);
+        }
+        .booking-widget .form-control:focus, .booking-widget .form-select:focus {
+            border-color: var(--accent-gold);
+            box-shadow: none;
+        }
+
+        /* --- SECTION HEADER --- */
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        .section-header .sub-title {
+            color: var(--accent-gold);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 0.85rem;
+            display: block;
+            margin-bottom: 10px;
+        }
+        .section-header .main-title {
+            font-size: 2.5rem;
+            position: relative;
+            padding-bottom: 20px;
+            color: var(--primary-dark);
+        }
+        .section-header .main-title::after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 2px;
+            background-color: var(--accent-gold);
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* --- CARDS & HOVER EFFECTS (ROOMS, SERVICES) --- */
+        .room-card {
+            background: var(--pure-white);
+            border: none;
+            border-radius: 0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+            transition: var(--transition-smooth);
+            overflow: hidden;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        .room-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 45px rgba(0,0,0,0.09);
+        }
+        .room-img-container {
+            position: relative;
+            overflow: hidden;
+            padding-top: 66.67%; /* 3:2 Aspect Ratio */
+        }
+        .room-img-container img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-smooth);
+        }
+        .room-card:hover .room-img-container img {
+            transform: scale(1.08);
+        }
+        .room-price-tag {
+            position: absolute;
+            bottom: 15px;
+            right: 15px;
+            background-color: rgba(31, 77, 58, 0.95);
+            color: var(--pure-white);
+            padding: 8px 16px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            backdrop-filter: blur(5px);
+        }
+        .room-price-tag span {
+            color: var(--accent-gold);
+            font-family: var(--font-headings);
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+        .room-body {
+            padding: 25px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        .room-specs {
+            border-top: 1px solid #F0F0F0;
+            border-bottom: 1px solid #F0F0F0;
+            padding: 12px 0;
+            margin: 15px 0;
+            font-size: 0.8rem;
+            color: #666;
+        }
+
+        /* --- GLASSMORPHISM & UTILITIES --- */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            color: var(--pure-white);
+            padding: 40px;
+            transition: var(--transition-smooth);
+        }
+        .glass-card:hover {
+            background: rgba(255, 255, 255, 0.12);
+            border-color: rgba(255, 255, 255, 0.25);
+        }
+
+        /* --- FACILITIES & AMENITIES --- */
+        .facility-box {
+            background: var(--pure-white);
+            border: 1px solid #F0F0F0;
+            padding: 35px 25px;
+            text-align: center;
+            transition: var(--transition-smooth);
+            height: 100%;
+        }
+        .facility-box:hover {
+            border-color: transparent;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.06);
+            transform: translateY(-5px);
+        }
+        .facility-box i {
+            font-size: 2.5rem;
+            color: var(--accent-gold);
+            display: inline-block;
+            margin-bottom: 20px;
+            transition: var(--transition-smooth);
+        }
+        .facility-box:hover i {
+            color: var(--primary-dark);
+            transform: scale(1.1);
+        }
+
+        /* --- EXPERIENCE CARDS --- */
+        .experience-card {
+            position: relative;
+            overflow: hidden;
+            height: 380px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+        .experience-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-smooth);
+        }
+        .experience-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to top, rgba(31, 77, 58, 0.95) 10%, rgba(0,0,0,0.2) 70%);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 30px;
+            transition: var(--transition-smooth);
+        }
+        .experience-card:hover .experience-img {
+            transform: scale(1.1);
+        }
+        .experience-card:hover .experience-overlay {
+            background: linear-gradient(to top, rgba(31, 77, 58, 0.98) 30%, rgba(31, 77, 58, 0.4) 100%);
+        }
+
+        /* --- MASONRY GALLERY --- */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            grid-gap: 15px;
+            grid-auto-rows: 240px;
+            grid-auto-flow: dense;
+        }
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-smooth);
+        }
+        .gallery-item:hover img {
+            transform: scale(1.08);
+        }
+        .gallery-item-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(31, 77, 58, 0.85);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: var(--transition-smooth);
+            color: var(--pure-white);
+        }
+        .gallery-item:hover .gallery-item-overlay {
+            opacity: 1;
+        }
+        .gallery-wide { grid-column: span 2; }
+        .gallery-tall { grid-row: span 2; }
+
+        /* --- LIGHTBOX MODAL --- */
+        .lightbox-modal .modal-content {
+            background: transparent;
+            border: none;
+        }
+        .lightbox-modal .modal-body {
+            position: relative;
+            padding: 0;
+        }
+        .lightbox-modal .btn-close {
+            position: absolute;
+            top: -40px;
+            right: 0;
+            filter: invert(1);
+            opacity: 1;
+        }
+
+        /* --- STATS COUNTDOWN --- */
+        .stats-section {
+            background: linear-gradient(rgba(31,77,58,0.92), rgba(31,77,58,0.92)),
+                        url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+            color: var(--pure-white);
+            padding: 80px 0;
+        }
+        .stat-number {
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: var(--accent-gold);
+            font-family: var(--font-headings);
+            display: block;
+            margin-bottom: 5px;
+        }
+        .stat-label {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 400;
+            color: rgba(255,255,255,0.8);
+        }
+
+        /* --- TESTIMONIALS CAROUSEL --- */
+        .testimonial-card {
+            background-color: var(--pure-white);
+            padding: 50px 40px;
+            box-shadow: 0 10px 35px rgba(0,0,0,0.03);
+            margin: 15px;
+        }
+        .guest-img {
+            width: 75px;
+            height: 75px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--warm-beige);
+        }
+        .rating-stars i {
+            color: var(--accent-gold);
+            margin-right: 2px;
+            font-size: 0.9rem;
+        }
+        .carousel-indicators [data-bs-target] {
+            background-color: var(--primary-dark);
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            margin: 0 6px;
+        }
+
+        /* --- OFFERS --- */
+        .offer-card {
+            border: none;
+            border-radius: 0;
+            background-color: var(--warm-beige);
+            transition: var(--transition-smooth);
+            height: 100%;
+        }
+        .offer-card:hover {
+            box-shadow: 0 15px 40px rgba(0,0,0,0.06);
+        }
+        .offer-badge {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background-color: var(--accent-gold);
+            color: var(--pure-white);
+            padding: 5px 15px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* --- ACCORDION SYSTEM --- */
+        .accordion-item {
+            border: none;
+            margin-bottom: 15px;
+            background-color: var(--warm-beige);
+        }
+        .accordion-button {
+            border-radius: 0 !important;
+            font-family: var(--font-headings);
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--primary-dark);
+            padding: 20px 25px;
+            background-color: var(--warm-beige);
+            box-shadow: none !important;
+        }
+        .accordion-button:not(.collapsed) {
+            background-color: var(--primary-dark);
+            color: var(--pure-white);
+        }
+        .accordion-button::after {
+            filter: sepia(100%) hue-rotate(5deg) saturate(900%);
+        }
+        .accordion-button:not(.collapsed)::after {
+            filter: invert(1);
+        }
+        .accordion-body {
+            padding: 25px;
+            background-color: var(--pure-white);
+            border: 1px solid var(--warm-beige);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* --- NEWSLETTER --- */
+        .newsletter-section {
+            background-color: var(--primary-dark);
+            color: var(--pure-white);
+            padding: 80px 0;
+        }
+
+        /* --- CONTACT INFRASTRUCTURE --- */
+        .contact-info-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 30px;
+        }
+        .contact-info-item i {
+            font-size: 1.5rem;
+            color: var(--accent-gold);
+            margin-right: 20px;
+            margin-top: 3px;
+        }
+        .contact-form .form-control {
+            border-radius: 0;
+            padding: 14px;
+            background-color: var(--warm-beige);
+            border: 1px solid transparent;
+            font-size: 0.9rem;
+            transition: var(--transition-smooth);
+        }
+        .contact-form .form-control:focus {
+            background-color: var(--pure-white);
+            border-color: var(--accent-gold);
+            box-shadow: none;
+        }
+
+        /* --- FOOTER PLATFORM --- */
+        .main-footer {
+            background-color: #161616;
+            color: rgba(255,255,255,0.75);
+            padding: 80px 0 30px 0;
+            font-size: 0.9rem;
+            border-top: 4px solid var(--accent-gold);
+        }
+        .footer-heading {
+            color: var(--pure-white);
+            font-size: 1.25rem;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        .footer-heading::after {
+            content: '';
+            position: absolute;
+            width: 30px;
+            height: 2px;
+            background-color: var(--accent-gold);
+            left: 0;
+            bottom: 0;
+        }
+        .footer-links list-style: none; padding-left: 0; {
+            list-style: none;
+            padding-left: 0;
+        }
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+        .footer-links a {
+            color: rgba(255,255,255,0.7);
+            text-decoration: none;
+            transition: var(--transition-smooth);
+        }
+        .footer-links a:hover {
+            color: var(--accent-gold);
+            padding-left: 5px;
+        }
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.06);
+            padding-top: 35px;
+            margin-top: 50px;
+            font-size: 0.8rem;
+        }
+
+        /* --- FIXED ELEMENTS --- */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25D366;
+            color: white;
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            z-index: 1000;
+            transition: var(--transition-smooth);
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            color: white;
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            background-color: var(--primary-dark);
+            color: white;
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+            z-index: 1000;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition-smooth);
+            border: 1px solid var(--accent-gold);
+            text-decoration: none;
+        }
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+        .back-to-top:hover {
+            background-color: var(--accent-gold);
+            color: var(--pure-white);
+        }
+
+        /* --- PRELOAD ANIMATION ENGINE --- */
+        #preloader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: var(--primary-dark);
+            z-index: 9999;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            transition: opacity 0.6s ease;
+        }
+        .spinner-gold {
+            width: 50px;
+            height: 50px;
+            border: 3px solid rgba(201, 162, 39, 0.2);
+            border-radius: 50%;
+            border-top-color: var(--accent-gold);
+            animation: spin 1s linear infinite;
+        }
+
+        /* --- ANIMATIONS KEYS --- */
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+
+        /* --- RESPONSIVE MODIFICATIONS --- */
+        @media (max-width: 991.98px) {
+            .navbar {
+                background-color: var(--primary-dark) !important;
+                padding: 15px 0;
+            }
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            .booking-widget-container {
+                margin-top: 30px;
+            }
+            .section-padding {
+                padding: 60px 0;
+            }
+        }
+    </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNavbar" data-bs-offset="100">
+
+    <!-- Preloader Lifecycle Module -->
+    <div id="preloader" role="status" aria-label="Loading platform elements">
+        <div class="spinner-gold mb-3"></div>
+        <h2 class="text-white h5 tracking-wide font-headings">Afrikala Villa</h2>
+    </div>
+
+    <!-- 1. Sticky Navigation Interface -->
+    <nav id="mainNavbar" class="navbar navbar-expand-lg navbar-dark fixed-top" aria-label="Main Site Navigation">
+        <div class="container">
+            <a class="navbar-brand" href="#home">AFRIKALA<span>VILLA</span></a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#rooms">Rooms</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#facilities">Facilities</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#dining">Dining</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experiences">Experiences</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#offers">Offers</a></li>
+                    <li class="nav-item"><a class="nav-link href-target" href="#contact">Contact</a></li>
+                    <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                        <a class="btn btn-gold px-4 text-nowrap" href="#booking-anchor">Book Now</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. Hero Component -->
+    <header id="home" class="hero-section">
+        <div class="container position-relative z-2">
+            <h1 class="hero-title">Experience Luxury in the<br>Heart of Africa</h1>
+            <p class="hero-subtitle">Discover exceptional comfort, elegant accommodation, world-class hospitality, and unforgettable experiences at Afrikala Villa.</p>
+            <div class="hero-buttons">
+                <a href="#booking-anchor" class="btn btn-gold me-3">Book Your Stay</a>
+                <a href="#rooms" class="btn btn-outline-gold text-white border-white">Explore Rooms</a>
+            </div>
+        </div>
+        <a href="#about" class="scroll-indicator" aria-label="Scroll downwards to content sections">
+            <span>Scroll Down</span>
+            <i class="bi bi-chevron-down"></i>
+        </a>
+    </header>
+
+    <!-- 3. Dynamic Booking Engine Interface -->
+    <div id="booking-anchor" class="booking-widget-container">
+        <div class="container">
+            <div class="booking-widget">
+                <form class="row g-3 align-items-end" onsubmit="event.preventDefault(); alert('Availability Check Initiated: Redirecting to booking configuration system...');">
+                    <div class="col-lg-2 col-md-6">
+                        <label for="checkin" class="form-label">Check-in Date</label>
+                        <input type="date" class="form-control" id="checkin" required>
+                    </div>
+                    <div class="col-lg-2 col-md-6">
+                        <label for="checkout" class="form-label">Check-out Date</label>
+                        <input type="date" class="form-control" id="checkout" required>
+                    </div>
+                    <div class="col-lg-2 col-md-6">
+                        <label for="adults" class="form-label">Adults</label>
+                        <select id="adults" class="form-select">
+                            <option value="1">1 Adult</option>
+                            <option value="2" selected>2 Adults</option>
+                            <option value="3">3 Adults</option>
+                            <option value="4">4 Adults</option>
+                        </select>
+                    </div>
+                    <div class="col-lg-2 col-md-6">
+                        <label for="children" class="form-label">Children</label>
+                        <select id="children" class="form-select">
+                            <option value="0" selected>0 Children</option>
+                            <option value="1">1 Child</option>
+                            <option value="2">2 Children</option>
+                        </select>
+                    </div>
+                    <div class="col-lg-2 col-md-6">
+                        <label for="roomType" class="form-label">Room Type</label>
+                        <select id="roomType" class="form-select">
+                            <option value="deluxe">Deluxe Room</option>
+                            <option value="executive">Executive Suite</option>
+                            <option value="presidential">Presidential Suite</option>
+                            <option value="honeymoon">Honeymoon Suite</option>
+                        </select>
+                    </div>
+                    <div class="col-lg-2 col-md-12">
+                        <button type="submit" class="btn btn-dark-green w-100 py-3">Check Availability</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- 4. About Core Section -->
+        <section id="about" class="section-padding">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6">
+                        <span class="text-uppercase tracking-wider fw-bold text-color" style="color:var(--accent-gold); letter-spacing:2px; font-size:0.85rem;">Welcome to Paradise</span>
+                        <h2 class="display-5 mb-4 font-headings color-primary-dark" style="color:var(--primary-dark);">Where African Heritage Meets Unmatched Luxury</h2>
+                        <p class="text-muted mb-4">Nestled gracefully amid breathtaking natural panoramas, Afrikala Villa redefines modern premium hospitality. We seamlessly curate highly authentic indigenous heritage with refined architectural opulence, promising elements of isolation, luxury, and spiritual comfort.</p>
+                        <div class="row g-3 mb-4">
+                            <div class="col-sm-6 d-flex align-items-center">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i> Unrivaled Wilderness Views
+                            </div>
+                            <div class="col-sm-6 d-flex align-items-center">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i> World Class Private Spas
+                            </div>
+                            <div class="col-sm-6 d-flex align-items-center">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i> Michelin Inspired Dining
+                            </div>
+                            <div class="col-sm-6 d-flex align-items-center">
+                                <i class="bi bi-check-circle-fill text-success me-2"></i> Bespoke Tour Curations
+                            </div>
+                        </div>
+                        <a href="#experiences" class="btn btn-gold">Discover Our Story</a>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=800&q=80" alt="Afrikala Villa Exterior Luxury Suite Architecture" class="img-fluid w-100 shadow-lg" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Featured Suite Architecture -->
+        <section id="rooms" class="section-padding bg-beige">
+            <div class="container">
+                <div class="section-header">
+                    <span class="sub-title">Sanctuaries of Peace</span>
+                    <h2 class="main-title">Rooms & Suites</h2>
+                </div>
+                <div class="row g-4">
+                    <!-- Card 1 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="room-card">
+                            <div class="room-img-container">
+                                <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=600&q=80" alt="Deluxe Sanctuary Room" loading="lazy">
+                                <div class="room-price-tag">From <span>$290</span> / Night</div>
+                            </div>
+                            <div class="room-body">
+                                <h3>Deluxe Room</h3>
+                                <p class="text-muted small">Elegant spaces designed perfectly for business professionals or leisure voyagers seeking comfort.</p>
+                                <div class="room-specs d-flex justify-content-between">
+                                    <span><i class="bi bi-arrows-angle-expand"></i> 45 m²</span>
+                                    <span><i class="bi bi-people"></i> 2 Guests</span>
+                                    <span><i class="bi bi-bed"></i> King Bed</span>
+                                </div>
+                                <div class="mt-auto d-flex justify-content-between gap-2">
+                                    <a href="#contact" class="btn btn-outline-gold w-100 py-2 btn-sm">Details</a>
+                                    <a href="#booking-anchor" class="btn btn-gold w-100 py-2 btn-sm">Book</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="col-lg-4 col-md-6">
+                        <div class="room-card">
+                            <div class="room-img-container">
+                                <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=600&q=80" alt="Executive Suite Oasis" loading="lazy">
+                                <div class="room-price-tag">From <span>$480</span> / Night</div>
+                            </div>
+                            <div class="room-body">
+                                <h3>Executive Suite</h3>
+                                <p class="text-muted small">Expansive lounge configurations combined with stunning balcony architecture facing the savanna views.</p>
+                                <div class="room-specs d-flex justify-content-between">
+                                    <span><i class="bi bi-arrows-angle-expand"></i> 75 m²</span>
+                                    <span><i class="bi bi-people"></i> 3 Guests</span>
+                                    <span><i class="bi bi-bed"></i> Grand King</span>
+                                </div>
+                                <div class="mt-auto d-flex justify-content-between gap-2">
+                                    <a href="#contact" class="btn btn-outline-gold w-100 py-2 btn-sm">Details</a>
+                                    <a href="#booking-anchor" class="btn btn-gold w-100 py-2 btn-sm">Book</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="col-lg-4 col-md-12">
+                        <div class="room-card">
+                            <div class="room-img-container">
+                                <img src="https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&w=600&q=80" alt="Presidential Imperial Pavilion" loading="lazy">
+                                <div class="room-price-tag">From <span>$950</span> / Night</div>
+                            </div>
+                            <div class="room-body">
+                                <h3>Presidential Suite</h3>
+                                <p class="text-muted small">The absolute pinnacle of luxury offering dedicated 24/7 personal butler support and private infinity pool.</p>
+                                <div class="room-specs d-flex justify-content-between">
+                                    <span><i class="bi bi-arrows-angle-expand"></i> 140 m²</span>
+                                    <span><i class="bi bi-people"></i> 4 Guests</span>
+                                    <span><i class="bi bi-bed"></i> 2 Master Beds</span>
+                                </div>
+                                <div class="mt-auto d-flex justify-content-between gap-2">
+                                    <a href="#contact" class="btn btn-outline-gold w-100 py-2 btn-sm">Details</a>
+                                    <a href="#booking-anchor" class="btn btn-gold w-100 py-2 btn-sm">Book</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Hotel Facilities Infrastructure -->
+        <section id="facilities" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="sub-title">World-Class Curations</span>
+                    <h2 class="main-title">Resort Facilities</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-3 col-md-6">
+                        <div class="facility-box">
+                            <i class="bi bi-water"></i>
+                            <h4>Infinity Pool</h4>
+                            <p class="text-muted small mb-0">Temperature-controlled panoramic oasis overlooking beautiful valleys.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="facility-box">
+                            <i class="bi bi-flower1"></i>
+                            <h4>Wellness & Spa</h4>
+                            <p class="text-muted small mb-0">Bespoke holistic treatments featuring premium mineral botanicals.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="facility-box">
+                            <i class="bi bi-cup-hot"></i>
+                            <h4>Fine Dining</h4>
+                            <p class="text-muted small mb-0">Michelin-standard international menus crafted by executive master chefs.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="facility-box">
+                            <i class="bi bi-airplane"></i>
+                            <h4>Airport Shuttle</h4>
+                            <p class="text-muted small mb-0">Luxury private fleet logistical pickup and transport infrastructure.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Dining Showcase -->
+        <section id="dining" class="section-padding bg-beige">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6 order-2 order-lg-1">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80" alt="Gourmet Dining Experience at Afrikala Villa" class="img-fluid shadow-lg w-100" loading="lazy">
+                    </div>
+                    <div class="col-lg-6 order-1 order-lg-2">
+                        <div class="ps-lg-4">
+                            <span class="sub-title text-uppercase tracking-wider fw-bold text-color d-block mb-2" style="color:var(--accent-gold); letter-spacing:2px; font-size:0.85rem;">Culinary Excellence</span>
+                            <h2 class="display-6 font-headings mb-4" style="color:var(--primary-dark);">A Symphony of African and International Flavors</h2>
+                            <p class="text-muted mb-4">Indulge in exceptional fine dining options crafted with fresh organic ingredients sourced locally. From highly celebrated traditional delicacies to globally inspired avant-garde creations, our menus delight the most discerning epicureans.</p>
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="bg-white shadow-sm p-3 me-3 text-center" style="width:60px; height:60px; color:var(--accent-gold); font-size:1.3rem;"><i class="bi bi-clock"></i></div>
+                                <div>
+                                    <h5 class="mb-0 fw-bold">Breakfast, Lunch & Dinner</h5>
+                                    <p class="text-muted small mb-0">Open daily from 06:00 AM to 11:00 PM</p>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center mb-4">
+                                <div class="bg-white shadow-sm p-3 me-3 text-center" style="width:60px; height:60px; color:var(--accent-gold); font-size:1.3rem;"><i class="bi bi-glass-straw"></i></div>
+                                <div>
+                                    <h5 class="mb-0 fw-bold">The Horizon Rooftop Lounge</h5>
+                                    <p class="text-muted small mb-0">Craft cocktails and vintage collections until midnight</p>
+                                </div>
+                            </div>
+                            <a href="#contact" class="btn btn-dark-green">Reserve a Table</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Experiences Component -->
+        <section id="experiences" class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="sub-title">Unforgettable Journeys</span>
+                    <h2 class="main-title">Curated Experiences</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6">
+                        <div class="experience-card">
+                            <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=600&q=80" alt="Luxury Safari Tour" class="experience-img" loading="lazy">
+                            <div class="experience-overlay">
+                                <h3 class="text-white h4 mb-2">Guided Game Safaris</h3>
+                                <p class="text-white-50 small mb-0">Witness spectacular native wildlife up close inside prestigious private reserves.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6">
+                        <div class="experience-card">
+                            <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=600&q=80" alt="Cultural Dance Heritage Night" class="experience-img" loading="lazy">
+                            <div class="experience-overlay">
+                                <h3 class="text-white h4 mb-2">Cultural Heritage Evenings</h3>
+                                <p class="text-white-50 small mb-0">Immerse your spirit completely inside rhythmic storytelling, music, and bonfire rituals.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-12">
+                        <div class="experience-card">
+                            <img src="https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=600&q=80" alt="Hot Air Balloon Wilderness Tour" class="experience-img" loading="lazy">
+                            <div class="experience-overlay">
+                                <h3 class="text-white h4 mb-2">Savanna Balloon Safaris</h3>
+                                <p class="text-white-50 small mb-0">Greet majestic golden African sunrises floating calmly from high altitudes.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. Modern Masonry Photo Gallery -->
+        <section id="gallery" class="section-padding bg-beige">
+            <div class="container">
+                <div class="section-header">
+                    <span class="sub-title">Visual Narratives</span>
+                    <h2 class="main-title">Captured Elegance</h2>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item gallery-wide gallery-tall" onclick="openLightbox('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=80')">
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=600&q=80" alt="Resort Architecture Estate" loading="lazy">
+                        <div class="gallery-item-overlay"><i class="bi bi-zoom-in fs-2"></i></div>
+                    </div>
+                    <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1200&q=80')">
+                        <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=600&q=80" alt="Deluxe Room Setup" loading="lazy">
+                        <div class="gallery-item-overlay"><i class="bi bi-zoom-in fs-2"></i></div>
+                    </div>
+                    <div class="gallery-item gallery-tall" onclick="openLightbox('https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1200&q=80')">
+                        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=600&q=80" alt="Resort Pool Landscape" loading="lazy">
+                        <div class="gallery-item-overlay"><i class="bi bi-zoom-in fs-2"></i></div>
+                    </div>
+                    <div class="gallery-item gallery-wide" onclick="openLightbox('https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=80')">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80" alt="Fine Dining Gourmet Plate" loading="lazy">
+                        <div class="gallery-item-overlay"><i class="bi bi-zoom-in fs-2"></i></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox System Modal Component -->
+        <div class="modal fade lightbox-modal" id="lightboxModal" tabindex="-1" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-xl">
+                <div class="modal-content">
+                    <div class="modal-body text-center">
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close Lightbox"></button>
+                        <img id="lightboxImage" src="" alt="Expanded View Asset Target" class="img-fluid shadow-lg">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 10. Testimonials Module -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="sub-title">Guest Reflections</span>
+                    <h2 class="main-title">Stories & Testimonials</h2>
+                </div>
+                <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-indicators mb-0" style="bottom:-40px;">
+                        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="row justify-content-center">
+                                <div class="col-lg-8">
+                                    <div class="testimonial-card text-center">
+                                        <i class="bi bi-quote display-3 text-opacity-25 d-block mb-3" style="color:var(--accent-gold);"></i>
+                                        <p class="lead mb-4">"Staying at Afrikala Villa was an absolute revelation. The immaculate balance between high-end modern luxury infrastructure and rich, authentic local design aesthetic is flawless. The staff knows what you require even before you realize it yourself."</p>
+                                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80" alt="Elena Rostova Guest Portrait" class="guest-img mb-3" loading="lazy">
+                                        <h5 class="mb-1 fw-bold">Elena Rostova</h5>
+                                        <span class="text-muted small d-block mb-2">United Kingdom</span>
+                                        <div class="rating-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="row justify-content-center">
+                                <div class="col-lg-8">
+                                    <div class="testimonial-card text-center">
+                                        <i class="bi bi-quote display-3 text-opacity-25 d-block mb-3" style="color:var(--accent-gold);"></i>
+                                        <p class="lead mb-4">"The Presidential Suite layout blew all international expectations completely away. Waking up to panoramic valley views and enjoying private fine dining menus daily made our anniversary unparalleled. Truly five-star African hospitality."</p>
+                                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="Marcus Vance Guest Portrait" class="guest-img mb-3" loading="lazy">
+                                        <h5 class="mb-1 fw-bold">Marcus Vance</h5>
+                                        <span class="text-muted small d-block mb-2">United States</span>
+                                        <div class="rating-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 11. Special Offers Component -->
+        <section id="offers" class="section-padding bg-beige">
+            <div class="container">
+                <div class="section-header">
+                    <span class="sub-title">Exclusive Privileges</span>
+                    <h2 class="main-title">Special Packages</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card offer-card position-relative">
+                            <span class="offer-badge">Honeymoon Exclusive</span>
+                            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=600&q=80" alt="Honeymoon Package Sanctuary Setup" class="card-img-top" loading="lazy">
+                            <div class="card-body p-4">
+                                <h3 class="h4">Romantic Safari Escape</h3>
+                                <p class="text-muted small">Includes complimentary premium champagne upon arrival, private twilight dinners, and 90-minute couples massage packages.</p>
+                                <a href="#contact" class="btn btn-outline-gold w-100 mt-2">Claim Offer</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card offer-card position-relative">
+                            <span class="offer-badge">Seasonal Travel</span>
+                            <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=600&q=80" alt="Weekend Getaway Suite Setup" class="card-img-top" loading="lazy">
+                            <div class="card-body p-4">
+                                <h3 class="h4">Weekend Serenity Package</h3>
+                                <p class="text-muted small">Book a minimum of three nights over standard weekend dates and get a premium 20% markdown across all fine dining.</p>
+                                <a href="#contact" class="btn btn-outline-gold w-100 mt-2">Claim Offer</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-12 col-lg-4">
+                        <div class="card offer-card position-relative">
+                            <span class="offer-badge">Connoisseur Club</span>
+                            <img src="https://images.unsplash.com/photo-1561501900-3701fa6a0864?auto=format&fit=crop&w=600&q=80" alt="Extended Retreat Stay Infrastructure" class="card-img-top" loading="lazy">
+                            <div class="card-body p-4">
+                                <h3 class="h4">Extended Retreat Discretion</h3>
+                                <p class="text-muted small">Stay for 5+ nights to secure private airport limousine logistical mapping and dedicated custom daily activities configuration.</p>
+                                <a href="#contact" class="btn btn-outline-gold w-100 mt-2">Claim Offer</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 12. Statistics Core Engine Layer -->
+        <section class="stats-section text-center">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-6 col-md-3">
+                        <span class="stat-number" data-target="12500">0</span>
+                        <span class="stat-label">Happy Guests</span>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <span class="stat-number" data-target="48">0</span>
+                        <span class="stat-label">Luxury Rooms</span>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <span class="stat-number" data-target="15">0</span>
+                        <span class="stat-label">Awards Won</span>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <span class="stat-number" data-target="120">0</span>
+                        <span class="stat-label">Staff Experts</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 13. Accessible Accordion FAQ Infrastructure -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="sub-title">Got Questions?</span>
+                    <h2 class="main-title">Frequently Asked Questions</h2>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="accordion" id="faqAccordion">
+                            <div class="accordion-item">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                                        How do I guarantee or manage an online reservation?
+                                    </button>
+                                </h3>
+                                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        Reservations can be processed through our online configuration portal engine above, or by contacting our 24/7 dedicated guest hospitality concierge team directly via global digital channels.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                                        Do you provide continuous private international airport logistics transfers?
+                                    </button>
+                                </h3>
+                                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        Yes. We manage a fleet of premium luxury SUVs and multi-passenger vehicles optimized for comfortable and fully secure transfers. Kindly forward flight data 48 hours prior to arrival.
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h3 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                                        Are custom safari packages included within the standard room pricing maps?
+                                    </button>
+                                </h3>
+                                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                    <div class="accordion-body">
+                                        Standard safari configurations vary by suite tiers. Premium tiers feature daily morning excursions, whereas basic variants provide them as configurable supplementary add-ons.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 14 & 15. Contact Matrix & Communications Architecture -->
+        <section id="contact" class="section-padding bg-beige">
+            <div class="container">
+                <div class="row g-5">
+                    <div class="col-lg-5">
+                        <span class="sub-title text-uppercase tracking-wider fw-bold text-color d-block mb-2" style="color:var(--accent-gold); letter-spacing:2px; font-size:0.85rem;">Connect With Us</span>
+                        <h2 class="font-headings mb-4" style="color:var(--primary-dark); font-size:2.5rem;">Start Your Unforgettable Journey</h2>
+                        <p class="text-muted mb-5">Our guest relationships infrastructure functions around the clock. Contact us for private bookings, specific dietary notifications, event hosting, or general inquiries.</p>
+                        
+                        <div class="contact-info-item">
+                            <i class="bi bi-geo-alt-fill"></i>
+                            <div>
+                                <h5 class="fw-bold mb-1">Physical Location</h5>
+                                <p class="text-muted mb-0">Afrikala Reserve Road, Sector 07, Kenya Corridor</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <i class="bi bi-telephone-fill"></i>
+                            <div>
+                                <h5 class="fw-bold mb-1">Direct Communications</h5>
+                                <p class="text-muted mb-0">+254 700 000 000 | +254 711 000 000</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <i class="bi bi-envelope-fill"></i>
+                            <div>
+                                <h5 class="fw-bold mb-1">Electronic Mail Architecture</h5>
+                                <p class="text-muted mb-0">concierge@afrikalavilla.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="bg-white p-4 p-md-5 shadow-sm">
+                            <form class="contact-form row g-3" onsubmit="event.preventDefault(); alert('Message successfully logged. A luxury concierge manager will reach out within 2 hours.'); this.reset();">
+                                <div class="col-md-6">
+                                    <label for="formName" class="form-label small fw-bold text-uppercase">Full Name</label>
+                                    <input type="text" class="form-control" id="formName" required placeholder="e.g. Jane Doe">
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="formEmail" class="form-label small fw-bold text-uppercase">Email Address</label>
+                                    <input type="email" class="form-control" id="formEmail" required placeholder="name@domain.com">
+                                </div>
+                                <div class="col-12">
+                                    <label for="formSubject" class="form-label small fw-bold text-uppercase">Subject Matrix</label>
+                                    <input type="text" class="form-control" id="formSubject" required placeholder="How can our teams assist you?">
+                                </div>
+                                <div class="col-12">
+                                    <label for="formMessage" class="form-label small fw-bold text-uppercase">Detailed Inquiry Message</label>
+                                    <textarea class="form-control" id="formMessage" rows="5" required placeholder="Type the nuances of your requirements here..."></textarea>
+                                </div>
+                                <div class="col-12 mt-4">
+                                    <button type="submit" class="btn btn-dark-green w-100 py-3">Transmit Secure Transmission</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 15. Newsletter Ecosystem -->
+        <section class="newsletter-section text-center">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-6 col-md-8 px-4">
+                        <i class="bi bi-envelope-open display-4 mb-3 text-white-50"></i>
+                        <h2 class="font-headings mb-3">Join The Connoisseur Circle</h2>
+                        <p class="text-white-50 small mb-4">Receive elite updates on pristine migrations, bespoke seasonal villa transformations, and exclusive private pricing availability configurations.</p>
+                        <form class="d-flex flex-column flex-sm-row gap-2 justify-content-center" onsubmit="event.preventDefault(); alert('Subscribed to luxury updates successfully.'); this.reset();">
+                            <input type="email" class="form-control rounded-0 px-3 border-0" placeholder="Enter your email address" style="min-width: 260px;" required aria-label="Newsletter Email Field">
+                            <button type="submit" class="btn btn-gold text-nowrap">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 16. Structural Footer Architecture -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <span class="navbar-brand fs-3 d-block mb-3">AFRIKALA<span>VILLA</span></span>
+                    <p class="text-white-50 small pe-lg-4">An award-winning luxury sanctuary merging deep-rooted African architectural elements with high-end, responsive five-star guest comfort infrastructure.</p>
+                    <div class="d-flex gap-3 fs-5 mt-4">
+                        <a href="#" class="text-white-50" aria-label="Facebook Profile Link"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white-50" aria-label="Instagram Profile Link"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white-50" aria-label="Twitter Profile Link"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="text-white-50" aria-label="LinkedIn Company Profile"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home Base</a></li>
+                        <li><a href="#about">Our Essence</a></li>
+                        <li><a href="#rooms">Rooms & Suites</a></li>
+                        <li><a href="#facilities">Resort Assets</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h4 class="footer-heading">Experiences</h4>
+                    <ul class="footer-links">
+                        <li><a href="#experiences">Game Safaris</a></li>
+                        <li><a href="#dining">Fine Cuisine</a></li>
+                        <li><a href="#gallery">Visual Media</a></li>
+                        <li><a href="#offers">Active Offers</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <h4 class="footer-heading">Operational Hub</h4>
+                    <p class="text-white-50 small mb-2"><i class="bi bi-geo-alt me-2"></i> Afrikala Road, Sector 07, Kenya Corridor</p>
+                    <p class="text-white-50 small mb-2"><i class="bi bi-telephone me-2"></i> +254 700 000 000</p>
+                    <p class="text-white-50 small mb-0"><i class="bi bi-envelope me-2"></i> info@afrikalavilla.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center text-white-50">
+                <p class="mb-2 mb-md-0">&copy; 2026 Afrikala Villa Corporate Resort Group. All Rights Reserved Globally.</p>
+                <div class="d-flex gap-3">
+                    <a href="#" class="text-white-50 text-decoration-none">Privacy Engine</a>
+                    <a href="#" class="text-white-50 text-decoration-none">Terms of Engagement</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Fixed Floating Interactivity Triggers -->
+    <a href="https://wa.me/254700000000" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Initiate Instant WhatsApp Concierge Chat Thread">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <a href="#home" id="backToTop" class="back-to-top" aria-label="Return seamlessly to hero header top view">
+        <i class="bi bi-arrow-up"></i>
+    </a>
+
+    <!-- Bootstrap Core Dynamic Engines -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom Client-Side Dynamic Lifecycle Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            
+            // Preloader Teardown Module
+            const preloader = document.getElementById('preloader');
+            window.addEventListener('load', () => {
+                if(preloader) {
+                    preloader.style.opacity = '0';
+                    setTimeout(() => preloader.remove(), 600);
+                }
+            });
+            // Fallback safety for preloader if load event fires late
+            setTimeout(() => { if(preloader) preloader.remove(); }, 2500);
+
+            // Scroll Controlled Sticky Navigation Modifications
+            const navbar = document.getElementById('mainNavbar');
+            const backToTop = document.getElementById('backToTop');
+            
+            const handleScroll = () => {
+                if (window.scrollY > 50) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+
+                if (window.scrollY > 600) {
+                    backToTop.classList.add('visible');
+                } else {
+                    backToTop.classList.remove('visible');
+                }
+            };
+            window.addEventListener('scroll', handleScroll);
+            handleScroll(); // Run immediately on execution to capture immediate mid-page states
+
+            // Micro-Optimized High-Performance Counter Engine
+            const statNumbers = document.querySelectorAll('.stat-number');
+            const runCounterAnimation = () => {
+                statNumbers.forEach(stat => {
+                    const target = parseInt(stat.getAttribute('data-target'), 10);
+                    let count = 0;
+                    const speed = target / 50; // Dynamic scale increment steps
+                    
+                    const updateCount = () => {
+                        count += speed;
+                        if (count < target) {
+                            stat.innerText = Math.floor(count).toLocaleString() + "+";
+                            setTimeout(updateCount, 25);
+                        } else {
+                            stat.innerText = target.toLocaleString() + "+";
+                        }
+                    };
+                    updateCount();
+                });
+            };
+
+            // Intersection Observer configuring performance activation hooks for statistics counters
+            if ('IntersectionObserver' in window) {
+                const statsSection = document.querySelector('.stats-section');
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if(entry.isIntersecting) {
+                            runCounterAnimation();
+                            observer.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.2 });
+                if(statsSection) observer.observe(statsSection);
+            } else {
+                runCounterAnimation(); // Non-breaking fallback execution strategy
+            }
+        });
+
+        // Modular Lightbox Interface Actions
+        const lightboxModalInstance = new bootstrap.Modal(document.getElementById('lightboxModal'));
+        const lightboxImage = document.getElementById('lightboxImage');
+        
+        function openLightbox(imageUrl) {
+            if (lightboxImage && imageUrl) {
+                lightboxImage.src = imageUrl;
+                lightboxModalInstance.show();
+            }
+        }
+    </script>
+</body>
+</html>
